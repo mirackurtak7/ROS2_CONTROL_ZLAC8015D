@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<library path="zlac8015d_hardware">
+  <class name="zlac8015d_hardware/ZLAC8015DHardware" type="zlac8015d_hardware::ZLAC8015DHardware" base_class_type="hardware_interface::SystemInterface">
+    <description>
+      ROS2 Control hardware interface for ZLAC8015D Dual Channel Servo Driver
+    </description>
+  </class>
+</library>
+
